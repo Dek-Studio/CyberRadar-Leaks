@@ -1,0 +1,7 @@
+{
+    "title": "Incydent bezpieczeństwa 1Password",
+    "slug": "1password-wyciek-danych",
+    "description": "Po przejęciu konta GitHub pracownika atakujący uzyskał dostęp do systemów backendowych i części informacji o klientach. Firma zapewnia, że sejfy z hasłami, hasła i klucze szyfrujące nie zostały naruszone.",
+    "severity": 8,
+    "date": "03-12-2026"
+}

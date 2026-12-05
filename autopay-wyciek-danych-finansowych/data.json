@@ -1,0 +1,7 @@
+{
+    "title": "Cyberatak na Autopay",
+    "slug": "autopay-wyciek-danych-finansowych",
+    "description": "Autopay wykryło nieuprawniony dostęp do części infrastruktury i danych związanych z przetwarzanymi płatnościami. Możliwy zakres obejmuje dane kontaktowe, adres IP i dane karty, ale spółka nie potwierdziła ich skopiowania ani wykorzystania.",
+    "severity": 9,
+    "date": "13-11-2026"
+}

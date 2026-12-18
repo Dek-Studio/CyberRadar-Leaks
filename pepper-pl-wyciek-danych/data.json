@@ -1,0 +1,7 @@
+{
+    "title": "Incydent bezpieczeństwa i wyciek bazy danych Pepper.pl",
+    "slug": "pepper-pl-wyciek-danych",
+    "description": "16 grudnia 2026 r. Pepper.pl powiadomił o nieuprawnionym dostępie trwającym od nocy z 3 na 4 grudnia 2026 r. Atakujący uzyskał dostęp przez narzędzie zewnętrznego dostawcy i mógł skopiować dane z bazy użytkowników.",
+    "severity": 7,
+    "date": "16-12-2026"
+}

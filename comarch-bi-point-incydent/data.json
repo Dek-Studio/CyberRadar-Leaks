@@ -1,0 +1,7 @@
+{
+    "title": "Incydent bezpieczeństwa w platformie Comarch BI Point",
+    "slug": "comarch-bi-point-incydent",
+    "description": "7 grudnia 2026 r. wykryto i zatrzymano nieuprawniony dostęp do platformy Comarch BI Point. Odnotowano aktywność w tabelach z danymi kontrahentów, sprzedaży i księgowości; usługę tymczasowo wyłączono.",
+    "severity": 8,
+    "date": "17-12-2026"
+}

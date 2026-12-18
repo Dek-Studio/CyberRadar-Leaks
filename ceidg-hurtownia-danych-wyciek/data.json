@@ -1,0 +1,7 @@
+{
+    "title": "Wyciek danych z Hurtowni Danych CEIDG (dane.biznes.gov.pl)",
+    "slug": "ceidg-hurtownia-danych-wyciek",
+    "description": "11 grudnia 2026 r. w systemie dane.biznes.gov.pl wykryto incydent polegający na pozyskaniu powiadomień z Hurtowni Danych CEIDG, obejmujący m.in. numery PESEL i tokeny dostępowe.",
+    "severity": 8,
+    "date": "17-12-2026"
+}

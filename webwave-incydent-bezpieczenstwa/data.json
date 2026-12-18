@@ -1,0 +1,7 @@
+{
+    "title": "Incydent bezpieczeństwa w aplikacji WebWave",
+    "slug": "webwave-incydent-bezpieczenstwa",
+    "description": "Osoba nieuprawniona uzyskała dostęp do panelu administracyjnego i bazy danych WebWave, pobrała część danych oraz zmodyfikowała dane na niektórych kontach.",
+    "severity": 7,
+    "date": "17-12-2026"
+}

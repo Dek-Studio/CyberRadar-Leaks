@@ -10,6 +10,7 @@
 ### Reakcja i status
 
 - Spółki prowadzą intensywne działania w związku z wykrytym incydentem oraz szczegółową analizę techniczną w celu ustalenia rzeczywistego zakresu, przyczyn i potencjalnych konsekwencji zdarzenia.
+- **Aktualizacja (21–22 grudnia 2026 r.):** W mediach pojawiły się doniesienia o żądaniach okupu ze strony cyberprzestępców, które zostały odrzucone. 21 grudnia odbyła się pilna narada w Ministerstwie Aktywów Państwowych z udziałem ministra koordynatora służb specjalnych Tomasza Siemoniaka oraz prezesów kluczowych spółek Skarbu Państwa, podczas której wdrożono 19-punktowe rekomendacje wzmacniające cyberbezpieczeństwo.
 
 **Ocena:** poważny incydent w grupie energetycznej z wysokim prawdopodobieństwem nieuprawnionego pozyskania danych osobowych dużej liczby klientów.
 
